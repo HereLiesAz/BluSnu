@@ -213,7 +213,7 @@ class MainActivity : ComponentActivity() {
         }
     }
     private val macLookupClient by lazy { MacLookupClient(httpClient) }
-    private val appUpdateChecker by lazy { com.hereliesaz.blusnu.data.AppUpdateChecker(httpClient) }
+    private val appUpdateChecker by lazy { com.hereliesaz.blusnu.data.AppUpdateChecker(applicationContext) }
     private val developerSettingsManager by lazy {
         DeveloperSettingsManager(getSharedPreferences("blusnu_prefs", Context.MODE_PRIVATE))
     }
@@ -468,12 +468,12 @@ class MainActivity : ComponentActivity() {
                     }
                 } else {
                     // --- Update check: runs once per session, shows dialog if a newer release exists ---
-                    var updateVersion by remember { mutableStateOf<String?>(null) }
+                    var updateOffer by remember { mutableStateOf<com.hereliesaz.aznavrail.updates.AzUpdateResult.Available?>(null) }
                     LaunchedEffect(Unit) {
-                        updateVersion = appUpdateChecker.getLatestVersionIfNewer()
+                        updateOffer = appUpdateChecker.getLatestVersionIfNewer()
                     }
-                    updateVersion?.let { version ->
-                        UpdateAvailableDialog(latestVersion = version, onDismiss = { updateVersion = null })
+                    updateOffer?.let { offer ->
+                        UpdateAvailableDialog(latestVersion = offer.offer.version, releaseUrl = offer.url, onDismiss = { updateOffer = null })
                     }
 
                     // --- Developer Settings Guide: shown once per install ---
