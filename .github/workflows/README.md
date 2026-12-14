@@ -10,7 +10,6 @@ A grey unknown badge means no recorded outcome. No logs are stored in this READM
 
 | Workflow | Execution | Outcome |
 | --- | --- | --- |
-| Assign Jules to Issues | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/962304765?workflow=.github%2Fworkflows%2Fassign-jules.yml)](https://workflows.hereliesaz.workers.dev/outcome/962304765?workflow=.github%2Fworkflows%2Fassign-jules.yml&view=run) |
 | On-Demand Release Build | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/962304765?workflow=.github%2Fworkflows%2Fbuild-release.yml)](https://workflows.hereliesaz.workers.dev/outcome/962304765?workflow=.github%2Fworkflows%2Fbuild-release.yml&view=run) |
 | Clear Build Cache | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/962304765?workflow=.github%2Fworkflows%2Fclear-cache.yml)](https://workflows.hereliesaz.workers.dev/outcome/962304765?workflow=.github%2Fworkflows%2Fclear-cache.yml&view=run) |
 | Merged Build (Debug) | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/962304765?workflow=.github%2Fworkflows%2Fmerged-build.yml)](https://workflows.hereliesaz.workers.dev/outcome/962304765?workflow=.github%2Fworkflows%2Fmerged-build.yml&view=run) |
